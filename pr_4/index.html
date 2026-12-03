@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Голливуд — главная</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="flex min-h-screen flex-col bg-white font-serif text-slate-900">
+    <header>
+        <h1 class="bg-sky-200 px-4 py-3 text-xl font-bold">Голливуд: кино, которое знает весь мир</h1>
+
+        <nav class="px-4 py-2">
+            <input class="hidden peer" type="checkbox" id="menu-toggle">
+            <label class="inline-flex cursor-pointer rounded-md border border-sky-700 p-2 text-sky-900 md:hidden"
+                for="menu-toggle" aria-label="Показать или скрыть меню">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </label>
+
+            <div class="mt-2 hidden w-full peer-checked:block md:mt-0 md:block">
+                <ul class="flex flex-col gap-1 md:flex-row">
+                    <li><a class="block rounded-tr-xl rounded-bl-xl bg-sky-800 px-4 py-2 text-white"
+                            href="index.html">Главная</a></li>
+                    <li><a class="block rounded-tr-xl rounded-bl-xl px-4 py-2 hover:bg-sky-100"
+                            href="../pr_1/movie.html">Тёмный рыцарь</a></li>
+                    <li><a class="block rounded-tr-xl rounded-bl-xl px-4 py-2 hover:bg-sky-100"
+                            href="../pr_1/table.html">Таблица фильмов</a></li>
+                    <li><a class="block rounded-tr-xl rounded-bl-xl px-4 py-2 hover:bg-sky-100"
+                            href="#gallery">Галерея</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="mx-auto w-9/10 flex-1 space-y-5 py-3">
+        <section id="gallery" class="grid grid-cols-1 gap-1 sm:grid-cols-2 md:grid-cols-4">
+            <img class="sm:col-span-2 h-24 w-full object-cover sm:h-28 lg:h-32" src="images/dark-knight-wide.jpg"
+                width="1280" height="220" alt="Кадр из фильма «Тёмный рыцарь»">
+            <img class="h-24 w-full object-cover sm:h-28 lg:h-32" src="images/inception-narrow.jpg" width="634"
+                height="220" alt="Кадр из фильма «Начало»">
+            <img class="h-24 w-full object-cover sm:h-28 lg:h-32" src="images/jurassic-park-narrow.jpg" width="634"
+                height="220" alt="Кадр из фильма «Парк Юрского периода»">
+            <img class="h-24 w-full object-cover sm:h-28 lg:h-32" src="images/titanic-narrow.jpg" width="634"
+                height="220" alt="Кадр из фильма «Титаник»">
+            <img class="h-24 w-full object-cover sm:h-28 lg:h-32" src="images/shawshank-narrow.jpg" width="634"
+                height="220" alt="Кадр из фильма «Побег из Шоушенка»">
+            <img class="sm:col-span-2 h-24 w-full object-cover sm:h-28 lg:h-32" src="images/godfather-wide.jpg"
+                width="1280" height="220" alt="Кадр из фильма «Крёстный отец»">
+        </section>
+
+        <div class="grid gap-5 lg:grid-cols-10 lg:gap-6">
+            <div class="space-y-3 lg:col-span-7">
+                <article class="border border-slate-400 p-4">
+                    <h2 class="mb-3 text-center text-lg font-bold">Что такое Голливуд</h2>
+                    <div class="grid items-start gap-4 md:grid-cols-8">
+                        <p class="md:col-span-3">Голливуд — район Лос-Анджелеса в Калифорнии, ставший синонимом
+                            американской киноиндустрии. Первые студии появились здесь в 1910-х годах: мягкий климат,
+                            солнечная погода и разнообразные пейзажи рядом позволяли снимать почти круглый год.
+                            Знаменитая надпись на холме Гриффит-парка первоначально читалась как «Hollywoodland»
+                            и была рекламой жилого квартала. Здесь расположены павильоны крупнейших студий,
+                            а в Dolby Theatre проходит церемония «Оскар».</p>
+                        <div class="md:col-span-3">
+                            <p>Этот сайт — небольшой справочник по голливудским фильмам: ниже рассказы о нескольких
+                                картинах, а в таблице собраны 50 известных лент с годом выхода, бюджетом, сборами и
+                                рейтингом. Голливудские студии делят между собой «большая пятёрка»: Warner Bros.,
+                                Universal, Paramount, Walt Disney и Sony Pictures. Первая церемония вручения премии
+                                «Оскар» прошла 16 мая 1929 года. Главная улица района — Голливудский бульвар
+                                со знаменитой Аллеей славы.</p>
+                            <p class="mt-2 text-right"><a class="text-sky-800 underline hover:text-sky-600"
+                                    href="../pr_1/table.html">Таблица фильмов »</a></p>
+                        </div>
+                        <img class="mx-auto h-auto w-full max-w-40 md:col-span-2" src="images/article-hollywood.jpg"
+                            width="400" height="600" alt="Постер фильма «Крёстный отец»">
+                    </div>
+                </article>
+
+                <article class="border border-slate-400 p-4">
+                    <h2 class="mb-3 text-center text-lg font-bold">Тёмный рыцарь (2008)</h2>
+                    <div class="grid items-start gap-4 md:grid-cols-4">
+                        <p>Вторая часть трилогии Нолана о Бэтмене. Бэтмен, комиссар Гордон и прокурор Харви Дент
+                            пытаются очистить Готэм от организованной преступности, но на их пути встаёт Джокер — хаос,
+                            который невозможно купить или запугать. Фильм вышел в 2008 году, режиссёром и соавтором
+                            сценария стал Кристофер Нолан. В главных ролях снялись Кристиан Бейл, Хит Леджер, Аарон
+                            Экхарт и Мэгги Джилленхол.</p>
+                        <img class="mx-auto h-auto w-full max-w-40 md:col-span-2 md:max-w-56"
+                            src="images/article-dark-knight.jpg" width="400" height="600"
+                            alt="Постер фильма «Тёмный рыцарь»">
+                        <div>
+                            <p>Роль Джокера принесла Хиту Леджеру посмертный «Оскар». Картина стала одной из первых
+                                крупных игровых лент, часть которой снята камерами IMAX, и самым кассовым фильмом
+                                2008 года. Сюжет строится на противостоянии Бэтмена и Джокера в борьбе за душу города.
+                            </p>
+                            <p class="mt-2"><a class="text-sky-800 underline hover:text-sky-600"
+                                    href="../pr_1/movie.html">Подробнее
+                                    »</a></p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <aside
+                class="grid content-start gap-5 border-t border-slate-400 pt-4 sm:grid-cols-2 lg:col-span-3 lg:grid-cols-1 lg:content-between lg:border-t-0 lg:border-l lg:pt-0 lg:pl-4">
+                <article class="flex flex-col gap-3 md:flex-row md:items-start">
+                    <div class="md:flex-1">
+                        <h2 class="text-center text-lg font-bold md:text-right">Начало</h2>
+                        <p class="mt-1">Вор, крадущий идеи из снов, должен внедрить мысль в сознание наследника
+                            корпорации.</p>
+                        <p class="mt-1 text-right"><a class="text-sky-800 underline hover:text-sky-600"
+                                href="../pr_1/table.html#:~:text=Начало">Подробнее
+                                »</a></p>
+                    </div>
+                    <img class="mx-auto h-auto w-20 md:mx-0" src="images/side-inception.jpg" width="400" height="600"
+                        alt="Постер фильма «Начало»">
+                </article>
+
+                <article class="flex flex-col gap-3 md:flex-row md:items-start">
+                    <div class="md:flex-1">
+                        <h2 class="text-center text-lg font-bold md:text-right">Титаник</h2>
+                        <p class="mt-1">История любви пассажиров разных классов на фоне гибели легендарного лайнера
+                            в апреле 1912 года.</p>
+                        <p class="mt-1 text-right"><a class="text-sky-800 underline hover:text-sky-600"
+                                href="../pr_1/table.html#:~:text=Титаник">Подробнее »</a></p>
+                    </div>
+                    <img class="mx-auto h-auto w-20 md:mx-0" src="images/side-titanic.jpg" width="400" height="600"
+                        alt="Постер фильма «Титаник»">
+                </article>
+
+                <article class="flex flex-col gap-3 md:flex-row md:items-start">
+                    <div class="md:flex-1">
+                        <h2 class="text-center text-lg font-bold md:text-right">Парк Юрского периода</h2>
+                        <p class="mt-1">Учёные оживляют динозавров по ДНК из древнего янтаря, и система безопасности
+                            парка даёт сбой.</p>
+                        <p class="mt-1 text-right"><a class="text-sky-800 underline hover:text-sky-600"
+                                href="../pr_1/table.html#:~:text=Парк%20Юрского%20периода">Подробнее »</a></p>
+                    </div>
+                    <img class="mx-auto h-auto w-20 md:mx-0" src="images/side-jurassic-park.jpg" width="400" height="600"
+                        alt="Постер фильма «Парк Юрского периода»">
+                </article>
+
+                <article class="flex flex-col gap-3 md:flex-row md:items-start">
+                    <div class="md:flex-1">
+                        <h2 class="text-center text-lg font-bold md:text-right">Побег из Шоушенка</h2>
+                        <p class="mt-1">Банкир Энди Дюфрейн, осуждённый за убийство, годами ищет путь на свободу.</p>
+                        <p class="mt-1 text-right"><a class="text-sky-800 underline hover:text-sky-600"
+                                href="../pr_1/table.html#:~:text=Побег%20из%20Шоушенка">Подробнее »</a></p>
+                    </div>
+                    <img class="mx-auto h-auto w-20 md:mx-0" src="images/side-shawshank.jpg" width="400" height="600"
+                        alt="Постер фильма «Побег из Шоушенка»">
+                </article>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="mt-2 bg-sky-200 px-4 py-3 text-center">
+        <p>2026 · Группа Б9124-09.03.04 · Гайнулин А.В.</p>
+    </footer>
+</body>
+
+</html>
